@@ -1,0 +1,1 @@
+# Recuperando dados: como obter uma única entrada
