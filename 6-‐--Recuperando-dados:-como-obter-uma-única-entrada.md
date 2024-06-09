@@ -6,3 +6,4 @@
 
 * perceba que agora é a "id" que pego, foque nisso
 
+* Lembra que é no controller é onde fica os métodos http
