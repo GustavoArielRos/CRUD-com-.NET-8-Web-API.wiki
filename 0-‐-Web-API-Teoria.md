@@ -29,6 +29,4 @@
 
 ![image](https://github.com/GustavoArielRos/CRUD-com-.NET-8-Web-API/assets/101509337/3eb786fb-e3aa-4d16-9007-74f697fd8d05)
 
-video: https://www.youtube.com/watch?v=5wVcxKbwgSc&list=PLgRlicSxjeMOUGRV28LGyqDgL0IySmGJ6
-
-
+video: https://www.youtube.com/watch?v=5wVcxKbwgSc&list=PLgRlicSxjeMOUGRV28LGyqDgL0IySmGJ
