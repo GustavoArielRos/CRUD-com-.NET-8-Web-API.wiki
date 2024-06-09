@@ -17,3 +17,4 @@ api - controller empty
 ![image](https://github.com/GustavoArielRos/CRUD-com-.NET-8-Web-API/assets/101509337/d789dcba-0b7e-4909-8940-043b5a4f93b3)
 
 * avisando que retorna uma lista de superherois 
+
